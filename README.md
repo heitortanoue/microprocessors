@@ -1,25 +1,25 @@
-# Aplicação de Microprocessadores (SEL0614)
+# Microprocessor Applications (SEL0614)
 > Heitor Tanoue de Mello - 12547260
 
-Este repositório contém materiais relacionados à disciplina de Aplicação de Microprocessadores. Os tópicos abordados incluem:
+This repository contains materials related to the Microprocessor Applications course. Topics covered include:
 
-- Introdução aos microprocessadores e microcontroladores.
-- Técnicas de programação para microcontroladores.
-- Desenvolvimento de firmware embarcado em linguagem C.
-- Estruturas internas de programas em C.
-- Desenvolvimento de projetos em sistemas embarcados utilizando:
-  - Portas de I/O.
-  - Interfaces de comunicação serial e paralela.
-  - Comunicação sem fio.
-  - Controle de motores com PWM.
-  - Conversores A/D.
-  - Display de LCD e outros periféricos.
+- Introduction to microprocessors and microcontrollers.
+- Microcontroller programming techniques.
+- Embedded firmware development in C.
+- Internal structure of C programs.
+- Embedded systems project development using:
+  - I/O ports.
+  - Serial and parallel communication interfaces.
+  - Wireless communication.
+  - Motor control with PWM.
+  - A/D converters.
+  - LCD displays and other peripherals.
 
-Este repositório serve como um recurso para estudantes e entusiastas que desejam aprender sobre microprocessadores e sua aplicação em sistemas embarcados.
+This repository serves as a resource for students and enthusiasts looking to learn about microprocessors and their applications in embedded systems.
 
-## Clonando o repositório
+## Cloning the Repository
 
-Para clonar o repositório, execute o seguinte comando:
+To clone the repository, run the following command:
 
 ```bash
 git clone https://github.com/heitortanoue/microprocessors.git
